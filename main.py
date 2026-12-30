@@ -14,7 +14,25 @@ EXCUSE = (
 )
 
 
+def validate_gate(text: str) -> None:
+    """Validasi gate entri: 1-280 karakter, tepat satu kalimat, tidak kosong."""
+    stripped = text.strip()
+    if not stripped:
+        raise ValueError("gate gagal: teks excuse kosong")
+    if not 1 <= len(stripped) <= 280:
+        raise ValueError(
+            f"gate gagal: panjang teks {len(stripped)} karakter di luar 1-280"
+        )
+    terminators = sum(stripped.count(mark) for mark in ".!?")
+    if terminators != 1 or stripped[-1] not in ".!?":
+        raise ValueError(
+            "gate gagal: teks harus tepat satu kalimat "
+            "dengan satu tanda akhir kalimat di ujung"
+        )
+
+
 def main() -> None:
+    validate_gate(EXCUSE)
     output_dir = Path(os.environ.get("OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
     (output_dir / "entry.txt").write_text(EXCUSE + "\n", encoding="utf-8")
