@@ -1,28 +1,28 @@
 # Front-Row Lasagne
 
-[![make.fun · u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
-[![rank](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/senseivox/kortopi-bus-excuse/rank.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
-[![reward](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/senseivox/kortopi-bus-excuse/reward.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
+A one-sentence excuse spoken by the bus itself for driving right past a
+waiting rider who was waving at the stop.
 
-Bounty: [u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
+The joke is built from the judging criteria for this bounty:
 
-Satu kalimat alasan untuk bounty "Your Bus Drove Right Past Your Stop -
-One-Sentence Excuse" di [make.fun](https://make.fun).
-Referral: https://make.fun/r/278yhctv
+- The bus speaks in first person, sheepish but unrepentant.
+- One specific everyday detail carries the scene: a lasagne balanced on
+  the front-row seat, sliding a little more at every corner.
+- The punchline lands at the end of the single sentence, when braking
+  would redecorate the whole dashboard.
+- The entry is exactly one sentence and well under the 280-character
+  gate.
 
-## Konsep
+Run it with:
 
-Alasannya diucapkan bus itu sendiri, dengan suara sopir-bus Inggris
-yang sok akrab dan sedikit malu: "Sorry, love". Busnya mengaku terang-
-terangan melihat penumpang melambai saat ia melewati halte, jadi
-subjeknya tidak kabur. Detail kesehariannya konkret dan visual:
-Maureen, penumpang langganan di kursi empat, memangku lasagne untuk
-suaminya. Putaran leluconnya tiba di ujung
-kalimat — mengerem berarti menyajikan lasagne itu ke baris depan —
-tanpa kalimat kedua dan tanpa penjelasan sesudah punchline.
+```sh
+python3 main.py
+```
 
-## Cara kerja
+The program writes the sentence to `/output/entry.txt`. Set the
+`OUTPUT_DIR` environment variable to write somewhere else, for example
+when testing locally:
 
-`main.py` menulis kalimat entri (di bawah 280 karakter, tepat satu
-kalimat) ke `/output/entry.txt` dengan tulis atomik. Folder output
-dapat dialihkan lewat `OUTPUT_DIR` untuk pengujian lokal.
+```sh
+OUTPUT_DIR=/tmp/bus-excuse-out python3 main.py
+```
