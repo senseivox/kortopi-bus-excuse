@@ -1,28 +1,32 @@
 # Front-Row Lasagne
 
-A one-sentence excuse spoken by the bus itself for driving right past a
-waiting rider who was waving at the stop.
+Entri bounty teks make.fun untuk kompetisi
+`u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64`.
 
-The joke is built from the judging criteria for this bounty:
+Program ini menulis satu kalimat alasan — diucapkan oleh bus itu
+sendiri — kenapa ia melewati halte saat penumpang melambai, ke
+`/output/entry.txt`.
 
-- The bus speaks in first person, sheepish but unrepentant.
-- One specific everyday detail carries the scene: a lasagne balanced on
-  the front-row seat, sliding a little more at every corner.
-- The punchline lands at the end of the single sentence, when braking
-  would redecorate the whole dashboard.
-- The entry is exactly one sentence and well under the 280-character
-  gate.
+Kriteria yang dipenuhi:
 
-Run it with:
+- Tepat satu kalimat (170 karakter, dalam gate 1–280 karakter UTF-8).
+- Suara bus sebagai pencerita yang membuat alasan.
+- Suara komik berkarakter dengan punchline di akhir kalimat
+  ("redecorated my whole dashboard").
+- Satu detail keseharian spesifik: lasagne yang seimbang di kursi
+  baris depan dan baru berhenti bergeser.
 
-```sh
+## Menjalankan
+
+```bash
 python3 main.py
 ```
 
-The program writes the sentence to `/output/entry.txt`. Set the
-`OUTPUT_DIR` environment variable to write somewhere else, for example
-when testing locally:
+Secara default hasil ditulis ke `/output/entry.txt`.
 
-```sh
-OUTPUT_DIR=/tmp/bus-excuse-out python3 main.py
+## Tes lokal
+
+```bash
+OUTPUT_DIR=/tmp/bus-excuse-out2 python3 main.py
+cat /tmp/bus-excuse-out2/entry.txt
 ```
